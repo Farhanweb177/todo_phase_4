@@ -1,3 +1,4 @@
+ HEAD
 # Todo Full-Stack Web Application
 
 A secure, multi-user todo web application with Next.js frontend, FastAPI backend, Neon PostgreSQL database, and JWT-based authentication.
@@ -100,3 +101,6 @@ Once the backend is running, visit `http://localhost:8000/docs` for interactive 
 ## License
 
 MIT
+
+# todo_phase_4
+ 4679b44b98809005fe200612c726ad49fc653e5d
